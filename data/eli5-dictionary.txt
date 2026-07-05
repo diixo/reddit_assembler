@@ -4137,7 +4137,6 @@ fissionable
 op
 Roberts
 Hindus
-terraforming
 Bahamas
 Chimps
 tau
@@ -6235,7 +6234,6 @@ RES
 cyst
 Salmon
 absorbers
-provisional
 Calais
 calluses
 fours
@@ -6710,7 +6708,6 @@ Falkland
 Wyoming
 cohort
 Vagus
-scaffolding
 pollinating
 50-100
 canadian
@@ -8886,7 +8883,6 @@ apologists
 wierd
 2x2
 hundredth
-crate
 illegals
 10M
 mosques
@@ -9914,7 +9910,6 @@ decadence
 stressor
 excommunicated
 clerical
-scaffold
 SIV
 sultan
 diffracted
@@ -10499,7 +10494,6 @@ blinkers
 GED
 creeks
 Bubonic
-Provisional
 Ford's
 faux
 ofcourse
@@ -10704,7 +10698,6 @@ chutes
 pf
 skyrocketing
 becasue
-crates
 Ramsey
 Pavlovian
 strawman
@@ -11099,7 +11092,6 @@ chromatophores
 scrimmage
 12pm
 Grad
-tailoring
 Redbull
 recon
 Non-Euclidean
@@ -14906,7 +14898,6 @@ Skrillex
 Exxon
 hemispheric
 Chickenpox
-triage
 sifting
 firstborn
 Berkshire
@@ -17369,7 +17360,6 @@ Rhineland
 glamorous
 antenna's
 undercarriage
-Terraforming
 Orson
 buster
 hemicellulose
@@ -19198,7 +19188,6 @@ muting
 Lingua
 Cr
 off-brand
-prescriptive
 Ethos
 nutritionists
 Rochester
@@ -19515,7 +19504,6 @@ overburden
 Hominids
 Wartime
 omen
-resettlement
 non-canonical
 crossbreeding
 glycoprotein
@@ -21823,7 +21811,6 @@ Ryan's
 awww
 time's
 pinprick
-terraformed
 outsmart
 E-cigs
 Paparazzi
@@ -22431,7 +22418,6 @@ DBZ
 Redskins
 non-classical
 QB's
-scaffolds
 disfavor
 Forex
 asinine
@@ -22948,7 +22934,6 @@ tartaric
 boasting
 15-18
 audiophiles
-whiteboards
 convents
 H's
 baritone
@@ -60387,7 +60372,6 @@ Hiddencamper
 Schoolbus
 Gnosticism
 Theists
-Scaffolding
 hostiles
 Tee
 Frosting
@@ -69354,7 +69338,6 @@ radiation-heavy
 genetically-identical
 dilly
 dally
-Resettlement
 theat
 Non-steroidal
 despots
@@ -73138,7 +73121,6 @@ vender
 bone-breaking
 penetrability
 egotism
-unredacted
 Motorsport
 negrito
 Hardiness
@@ -74345,7 +74327,6 @@ plant-like
 mathematician's
 dissapointed
 remotly
-attestations
 non-heat
 low-heat
 plenoptic
@@ -105137,7 +105118,6 @@ Bissau
 grrrrrr
 Aelinsaar
 marker-boards
-Whiteboards
 BF1's
 MKX's
 Occum's
@@ -109408,7 +109388,6 @@ expieriences
 5bn
 scalpibg
 cheese-making
-Triage
 insureres
 Brain's
 2000-4000rpm
@@ -145411,7 +145390,6 @@ Calvino
 Varo
 stongest
 Disreali
-Prescriptive
 Schlessinger
 perscriptive
 Payson
@@ -149560,7 +149538,6 @@ Infractions
 ignominia
 sartorial
 sartor
-Tailoring
 tyrannize
 hooding
 intersocietal
