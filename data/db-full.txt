@@ -2809,7 +2809,10 @@ Brighter
 Brightest
 Brightly
 Brightness
+Brill
+Brilliance
 Brilliant
+Brilliantly
 Bring
 Bringing
 Brings
@@ -5155,7 +5158,9 @@ Countdown
 Counted
 Counter
 Counter-Clockwise
+Counter-Intuitive
 Counter-clockwise
+Counter-intuitive
 Counteract
 Counteracting
 Counteraction
@@ -5706,6 +5711,7 @@ Dampen
 Dampened
 Dampening
 Damper
+Dampers
 Damping
 Dams
 Dance
@@ -9903,6 +9909,7 @@ Gaze
 Gb
 GeLU
 Gear
+Gearbox
 Geared
 Gearing
 Gears
@@ -11676,6 +11683,7 @@ Inbox
 Inbreeding
 Inc
 Incapacitated
+Incarnation
 Incense
 Incensed
 Incenses
@@ -12182,6 +12190,7 @@ Instructs
 Instrument
 Instrument's
 Instrumental
+Instrumentation
 Instrumented
 Instruments
 Insufficiency
@@ -12456,6 +12465,7 @@ Intuition
 Intuitions
 Intuitive
 Intuitively
+Intuitiveness
 Invade
 Invaded
 Invader
@@ -12831,6 +12841,8 @@ Kendo
 Kept
 Keras
 Kernel
+Kernel-Based
+Kernel-based
 KernelS
 Kernelized
 Kernels
@@ -13693,6 +13705,7 @@ Lovers
 Loves
 Loving
 Low
+Low-Bit
 Low-Code
 Low-Cost
 Low-Dimensional
@@ -13710,6 +13723,7 @@ Low-Power
 Low-Quality
 Low-Rank
 Low-Resolution
+Low-bit
 Low-code
 Low-cost
 Low-dimensional
@@ -15647,6 +15661,7 @@ Non-Blocking
 Non-Commercial
 Non-Compliance
 Non-Constant
+Non-Content
 Non-Continuous
 Non-Control
 Non-Convex
@@ -15655,6 +15670,7 @@ Non-Decreasing
 Non-Deterministic
 Non-Disclosure
 Non-Empty
+Non-Entity
 Non-Essential
 Non-Existence
 Non-Existent
@@ -15716,6 +15732,7 @@ Non-decreasing
 Non-deterministic
 Non-disclosure
 Non-empty
+Non-entity
 Non-essential
 Non-existence
 Non-existent
@@ -16612,6 +16629,7 @@ Overthink
 Overthinking
 Overthrow
 Overtime
+Overtrained
 Overturn
 Overturning
 Overturns
@@ -17310,6 +17328,7 @@ Photography
 Photon
 Photonic
 Photons
+Photorealism
 Photorealistic
 Photos
 Photoshop
@@ -17772,9 +17791,11 @@ Possums
 Post
 Post-Modern
 Post-Processing
+Post-Training
 Post-Traumatic
 Post-modern
 Post-processing
+Post-training
 Post-traumatic
 Postage
 Postal
@@ -17842,6 +17863,7 @@ Powers
 Powershell
 Powertrain
 Powertrains
+Practicability
 Practicable
 Practical
 Practicality
@@ -18184,6 +18206,7 @@ Problem
 Problem-Solving
 Problem-solving
 Problematic
+Problematically
 Problems
 Procedural
 Procedurally
@@ -18502,6 +18525,7 @@ Psycholinguistics
 Psychological
 Psychologically
 Psychologist
+Psychologists
 Psychology
 Psychopath
 Psychopaths
@@ -18611,6 +18635,7 @@ Pushes
 Pushing
 Pussy
 Put
+Putative
 Puts
 Putting
 Puzzle
@@ -20337,6 +20362,7 @@ Roadmap
 Roadmaps
 Roads
 Roadside
+Roadster
 Roadway
 Roadways
 Roam
@@ -20551,6 +20577,7 @@ SDL
 SDRAM
 SEO
 SEOs
+SFT
 SFTP
 SIMD
 SMS
@@ -21469,6 +21496,8 @@ Showers
 Showing
 Showman
 Shown
+Showroom
+Showrooms
 Shows
 Shred
 Shredded
@@ -21568,6 +21597,8 @@ Silicon
 Silicon-based
 Silicone
 Silk
+Sill
+Sills
 Silly
 Silver
 Silverlight
@@ -24225,6 +24256,7 @@ Tolerated
 Tolerates
 Tolerating
 Toll
+Tolls
 Tomato
 Tomatoes
 Tomb
@@ -30115,7 +30147,10 @@ brighter
 brightest
 brightly
 brightness
+brill
+brilliance
 brilliant
+brilliantly
 brindle
 bring
 bringing
@@ -32947,6 +32982,7 @@ counted
 countenance
 counter
 counter-clockwise
+counter-intuitive
 counteract
 counteracted
 counteracting
@@ -33592,6 +33628,7 @@ dampened
 dampening
 dampens
 damper
+dampers
 damping
 damply
 dams
@@ -34879,6 +34916,7 @@ directions
 directive
 directives
 directly
+directness
 director
 directories
 directors
@@ -35026,6 +35064,7 @@ discretization
 discretizations
 discretize
 discretized
+discretizes
 discretizing
 discriminability
 discriminant
@@ -36477,6 +36516,7 @@ engagement
 engagements
 engages
 engaging
+engagingly
 engine
 engine's
 engine-friendly
@@ -38953,6 +38993,7 @@ gb
 gcc
 gdb
 gear
+gearbox
 geared
 gearing
 gears
@@ -39570,6 +39611,8 @@ grudged
 grudges
 grueling
 gruff
+gruffly
+gruffness
 grumble
 grumbled
 grumbles
@@ -41091,6 +41134,7 @@ inbuilt
 inc
 incapable
 incapacitated
+incarnation
 incautious
 incense
 incensed
@@ -41797,6 +41841,7 @@ instructs
 instrument
 instrument's
 instrumental
+instrumentation
 instrumented
 instruments
 insufferable
@@ -42128,6 +42173,7 @@ intuition
 intuitions
 intuitive
 intuitively
+intuitiveness
 intune
 inure
 inured
@@ -42722,6 +42768,7 @@ kendo-ui
 kept
 keras
 kernel
+kernel-based
 kernelize
 kernelized
 kernelizes
@@ -43705,6 +43752,7 @@ loves
 loving
 lovingly
 low
+low-bit
 low-code
 low-cost
 low-dimensional
@@ -44901,6 +44949,7 @@ moderation
 moderator
 moderators
 modern
+modern-looking
 modernisation
 modernise
 modernised
@@ -45887,6 +45936,7 @@ non-compliance
 non-computational
 non-configurable
 non-constant
+non-content
 non-continuous
 non-control
 non-convex
@@ -45901,6 +45951,7 @@ non-doing
 non-embedding
 non-empty
 non-enterprise
+non-entity
 non-essential
 non-evil
 non-existence
@@ -47104,6 +47155,8 @@ overthrow
 overthrown
 overtime
 overtook
+overtrain
+overtrained
 overturn
 overturned
 overturning
@@ -47943,6 +47996,7 @@ photography
 photon
 photonic
 photons
+photorealism
 photorealistic
 photos
 photoshop
@@ -48508,6 +48562,7 @@ possums
 post
 post-modern
 post-processing
+post-training
 post-traumatic
 postage
 postal
@@ -48582,6 +48637,7 @@ powershell
 powertrain
 powertrains
 pqi
+practicability
 practicable
 practical
 practicality
@@ -49031,6 +49087,7 @@ probing
 problem
 problem-solving
 problematic
+problematically
 problems
 procedural
 procedurally
@@ -49432,6 +49489,7 @@ psycholinguistics
 psychological
 psychologically
 psychologist
+psychologists
 psychology
 psychopath
 psychopathic
@@ -49580,6 +49638,9 @@ pushing
 pushup
 pussy
 put
+putation
+putative
+putatively
 putout
 puts
 putting
@@ -51950,12 +52011,14 @@ rnns
 roach
 roaches
 road
+road-going
 roadblock
 roadblocks
 roadmap
 roadmaps
 roads
 roadside
+roadster
 roadway
 roadways
 roam
@@ -53446,7 +53509,9 @@ silicon
 silicon-based
 silicone
 silk
+sill
 silliest
+sills
 silly
 silver
 silvered
@@ -56841,6 +56906,7 @@ tolerated
 tolerates
 tolerating
 toll
+tolls
 tomato
 tomatoes
 tomb
@@ -59749,6 +59815,7 @@ well-suited
 well-targeted
 well-trained
 well-tuned
+well-used
 well-written
 wellbeing
 welldone
