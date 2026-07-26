@@ -21,8 +21,8 @@ def count_tokens_in_jsonl(file_path):
 
 
 dir = "datasets/arxiv-corpus/"
-file1 = "arxiv_cs_2015_2020.jsonl"
-file2 = "arxiv_cs_2021_2024.jsonl"
+file1 = "arxiv-cs-2015-2020.jsonl"
+file2 = "arxiv-cs-2021-2024.jsonl"
 
 tokens_file1 = count_tokens_in_jsonl(dir + file1)
 tokens_file2 = count_tokens_in_jsonl(dir + file2)

@@ -10,8 +10,8 @@ from utils import read_embedded_dict, filter_dictionary, clean_text, str_tokeniz
 
 
 
-filepath = "datasets/arxiv-corpus/arxiv_cs_2021_2024.jsonl" #=962567
-#filepath = "datasets/arxiv-corpus/arxiv_cs_2015_2020.jsonl" #=469458
+filepath = "datasets/arxiv-corpus/arxiv-cs-2021-2024.jsonl" #=962567
+#filepath = "datasets/arxiv-corpus/arxiv-cs-2015-2020.jsonl" #=469458
 
 
 start_date = date(2015, 1, 1)
@@ -99,7 +99,7 @@ def statistic():
 def processing(dictionary: Counter):
 
     idx = 0
-    with open("datasets/arxiv-corpus/arxiv_cs_2021_2024.jsonl", "r", encoding="utf-8") as f:
+    with open("datasets/arxiv-corpus/arxiv-cs-2021-2024.jsonl", "r", encoding="utf-8") as f:
 
         for line in f:
             idx += 1
@@ -125,7 +125,7 @@ def processing(dictionary: Counter):
 if __name__ == "__main__":
 
     #parse()
-    statistic()
+    #statistic()
 
     embedded_words = read_embedded_dict()
 
