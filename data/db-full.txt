@@ -741,8 +741,11 @@ Aiming
 Aims
 Ain't
 Air
-AirFlow
-AirPlanes
+Air-Conditioned
+Air-Conditioning
+Air-conditioned
+Air-conditioner
+Air-conditioning
 Airbag
 Airbags
 Aircraft
@@ -907,6 +910,7 @@ Alternating
 Alternative
 Alternatively
 Alternatives
+Alternator
 Alters
 Although
 Altitude
@@ -948,6 +952,7 @@ Amendable
 Amended
 Amendment
 Amendments
+Amenities
 America
 American
 Americans
@@ -1796,6 +1801,7 @@ Autofocus
 Autogen
 Autoimmune
 Autoloading
+Automakers
 Automate
 Automated
 Automatic
@@ -3260,6 +3266,7 @@ Cares
 Cargo
 Caricature
 Caricatures
+Caries
 Caring
 Carmaker
 Carnivorous
@@ -3290,8 +3297,10 @@ Carve
 Carved
 Carves
 Carving
+Cascadable
 Cascade
 Cascaded
+Cascader
 Cascades
 Cascading
 Case
@@ -3335,6 +3344,7 @@ Catapults
 Catastrophe
 Catastrophic
 Catastrophically
+Catatonic
 Catch
 Catches
 Catching
@@ -3405,6 +3415,7 @@ Censoring
 Censors
 Censorship
 Censure
+Census
 Cent
 CentOS
 Centaur
@@ -3463,6 +3474,7 @@ Chaining
 Chains
 Chainsaw
 Chair
+Chairman
 Chairs
 Chalet
 Chalk
@@ -4295,6 +4307,8 @@ Community
 Commutative
 Commutativity
 Commute
+Commuter
+Commuters
 Commuting
 Compact
 Compacted
@@ -4518,11 +4532,13 @@ Conceptually
 Concern
 Concerned
 Concerning
+Concernment
 Concerns
 Concert
 Concerts
 Concession
 Concessions
+Concierge
 Conciliating
 Concise
 Concisely
@@ -4706,6 +4722,7 @@ Consequential
 Consequentially
 Consequently
 Conservation
+Conservationists
 Conservatism
 Conservative
 Conserve
@@ -5023,6 +5040,7 @@ Cooled
 Cooler
 Coolest
 Cooling
+Cools
 Cooperate
 Cooperated
 Cooperating
@@ -5332,6 +5350,7 @@ Criminally
 Criminals
 Cringe
 Cringing
+Crippling
 Crises
 Crisis
 Crisp
@@ -5458,6 +5477,7 @@ Cruel
 Cruelty
 Cruise
 Cruises
+Cruising
 Crumbled
 Crumbling
 Crumbs
@@ -5467,6 +5487,7 @@ Crumpling
 Crunch
 Crunching
 Crunchy
+Crusade
 Crusader
 Crush
 Crushed
@@ -6094,6 +6115,7 @@ Deforming
 Defragmentation
 Defragmented
 Defragmenting
+Defroster
 Defrosting
 Deft
 Deftly
@@ -6150,6 +6172,7 @@ Delineated
 Delineation
 Deliver
 Deliverable
+Deliverables
 Delivered
 Deliveries
 Delivering
@@ -6966,6 +6989,7 @@ Distracting
 Distraction
 Distractions
 Distractor
+Distractors
 Distracts
 Distress
 Distressed
@@ -7791,6 +7815,7 @@ Enable
 Enabled
 Enablement
 Enabler
+Enablers
 Enables
 Enabling
 Enact
@@ -9002,6 +9027,7 @@ Fills
 Film
 Filmed
 Filming
+Filmmaker
 Films
 Filter
 Filtered
@@ -9630,7 +9656,9 @@ From-scratch
 Front
 Front-End
 Front-Facing
+Front-Wheel-Drive
 Front-end
+Front-engine
 Front-facing
 Frontal
 Frontend
@@ -9748,6 +9776,7 @@ Funniest
 Funny
 Fur
 Furious
+Furnace
 Furnished
 Furnishing
 Furniture
@@ -9868,6 +9897,7 @@ Gan
 Gang
 Gangs
 Gap
+Gapped
 Gaps
 Garage
 Garages
@@ -10549,6 +10579,7 @@ Handles
 Handling
 Handmade
 Handoff
+Handoffs
 Handout
 Handover
 Hands
@@ -11146,6 +11177,7 @@ How's
 How-To
 How-to
 Howbeit
+Howdy
 However
 Howl
 Howling
@@ -12121,7 +12153,9 @@ Inspirational
 Inspirations
 Inspire
 Inspired
+Inspirer
 Inspiring
+Inspiringly
 Instabilities
 Instability
 Instable
@@ -12398,6 +12432,7 @@ Intersection
 Intersectional
 Intersections
 Interspersed
+Interstate
 Interval
 Intervals
 Intervene
@@ -13023,6 +13058,7 @@ LLama
 LLama-3
 LLava
 LLms
+LM
 LMs
 LOL
 LSD
@@ -13854,6 +13890,7 @@ Madden
 Made
 Made-Up
 Madness
+Maestro
 Mafia
 Magazine
 Magazines
@@ -14496,6 +14533,7 @@ Mild
 Milder
 Mildly
 Mile
+Mileage
 Miles
 Milestone
 Milestones
@@ -15015,6 +15053,7 @@ Multi-Functional
 Multi-Genre
 Multi-Group
 Multi-Head
+Multi-Hop
 Multi-Input
 Multi-Key
 Multi-Label
@@ -15051,6 +15090,7 @@ Multi-Stage
 Multi-Step
 Multi-Task
 Multi-Tasking
+Multi-Tasks
 Multi-Term
 Multi-Threaded
 Multi-Threading
@@ -15085,6 +15125,7 @@ Multi-functional
 Multi-genre
 Multi-group
 Multi-head
+Multi-hop
 Multi-input
 Multi-key
 Multi-label
@@ -15120,6 +15161,7 @@ Multi-stage
 Multi-step
 Multi-task
 Multi-tasking
+Multi-tasks
 Multi-term
 Multi-threaded
 Multi-threading
@@ -15271,6 +15313,7 @@ Murmurs
 Muscle
 Muscles
 Muscular
+Muse
 Museum
 Museums
 Mushroom
@@ -16822,6 +16865,7 @@ Parallelogram
 Parallels
 Paralysis
 Paralyzed
+Paralyzing
 Param
 Parameter
 Parameter-Efficient
@@ -17031,6 +17075,7 @@ Payouts
 Paypal
 Payroll
 Pays
+Paywalls
 Pdf
 Peace
 Peaceful
@@ -19004,9 +19049,11 @@ Rationally
 Rationing
 Ratios
 Rats
+Rattle
 Rattlesnake
 Rave
 Ravel
+Raves
 Raw
 Ray
 Ray-Based
@@ -20798,6 +20845,7 @@ Scenarios
 Scene
 Scenery
 Scenes
+Scenic
 Scent
 Scepticism
 Schedule
@@ -21303,7 +21351,6 @@ Sexuality
 Sexualization
 Sexually
 Sexy
-Sh
 Shade
 Shaded
 Shader
@@ -21391,6 +21438,7 @@ Shelter
 Sheltered
 Shelters
 Shelves
+Shelving
 Sheriff
 Sheriffs
 Shield
@@ -21698,6 +21746,7 @@ Sits
 Sitter
 Sitters
 Sitting
+Situate
 Situated
 Situation
 Situational
@@ -22967,6 +23016,7 @@ Sub-String
 Sub-System
 Sub-Tasks
 Sub-Tree
+Sub-Word
 Sub-categories
 Sub-class
 Sub-graphs
@@ -22974,6 +23024,8 @@ Sub-optimal
 Sub-sequence
 Sub-system
 Sub-tasks
+Sub-word
+Sub-words
 Subarray
 Subarrays
 Subcategory
@@ -24943,10 +24995,12 @@ Ultra
 Ultra-Compact
 Ultra-High
 Ultra-Lightweight
+Ultra-Low
 Ultra-Wide
 Ultra-compact
 Ultra-high
 Ultra-lightweight
+Ultra-low
 Ultra-wide
 UltraWide
 Ultrabook
@@ -25391,6 +25445,7 @@ Unsatisfactory
 Unsatisfied
 Unsatisfying
 Unsaturated
+Unscheduled
 Unscientific
 Unsecured
 Unseen
@@ -25644,6 +25699,7 @@ VGG19
 VGGNet
 VGGnet
 VHDL
+VIP
 VISA
 VISAs
 VLMs
@@ -25995,6 +26051,7 @@ Voices
 Voicing
 Void
 Voiding
+Voids
 Voip
 Volatile
 Volatiles
@@ -26139,6 +26196,7 @@ Warmed
 Warmer
 Warmest
 Warming
+Warms
 Warmth
 Warmup
 Warn
@@ -26392,6 +26450,7 @@ WhatsApp
 Whatsapp
 Wheat
 Wheel
+Wheelbase
 Wheelchair
 Wheeled
 Wheels
@@ -26415,6 +26474,7 @@ Whichever
 While
 Whilst
 Whimsical
+Whimsy
 Whine
 Whiners
 Whining
@@ -26618,6 +26678,7 @@ Woody
 Wool
 Wooly
 Word
+Word-by-word
 Word2Vec
 Word2vec
 WordPiece
@@ -27628,6 +27689,10 @@ aims
 ain't
 aiohttp
 air
+air-condition
+air-conditioned
+air-conditioner
+air-conditioning
 airbag
 airbags
 aircraft
@@ -27812,6 +27877,7 @@ alternating
 alternative
 alternatively
 alternatives
+alternator
 alters
 although
 altitude
@@ -27865,6 +27931,8 @@ amended
 amendment
 amendments
 amends
+amenities
+amenity
 america
 american
 americans
@@ -28938,6 +29006,7 @@ autoloader
 autoloading
 automake
 automaker
+automakers
 automapper
 automate
 automated
@@ -29089,6 +29158,7 @@ back-off
 back-propagate
 back-propagated
 back-propagation
+back-seat
 back-up
 backbone
 backdoor
@@ -30670,6 +30740,7 @@ caressing
 cargo
 caricature
 caricatures
+caries
 caring
 carmaker
 carmakers
@@ -30703,8 +30774,10 @@ carve
 carved
 carves
 carving
+cascadable
 cascade
 cascaded
+cascader
 cascades
 cascading
 case
@@ -30755,6 +30828,7 @@ catapults
 catastrophe
 catastrophic
 catastrophically
+catatonic
 catch
 catched
 catches
@@ -30853,6 +30927,7 @@ censorship
 censure
 censured
 censuring
+census
 cent
 center
 centered
@@ -30919,6 +30994,7 @@ chains
 chainsaw
 chainsaws
 chair
+chairman
 chairs
 chalet
 chalk
@@ -31943,6 +32019,8 @@ commutative
 commutativity
 commute
 commuted
+commuter
+commuters
 commutes
 commuting
 compact
@@ -32209,11 +32287,13 @@ conceptually
 concern
 concerned
 concerning
+concernment
 concerns
 concert
 concerts
 concession
 concessions
+concierge
 conciliate
 conciliating
 conciliation
@@ -32460,6 +32540,8 @@ consequential
 consequentially
 consequently
 conservation
+conservationist
+conservationists
 conservatism
 conservative
 conservator
@@ -32828,6 +32910,7 @@ coolest
 cooling
 coolly
 coolness
+cools
 cooperate
 cooperated
 cooperating
@@ -33203,6 +33286,9 @@ cringed
 cringes
 cringing
 cripple
+crippled
+cripples
+crippling
 crises
 crisis
 crisp
@@ -33335,6 +33421,7 @@ cruelly
 cruelty
 cruise
 cruises
+cruising
 crumb
 crumbed
 crumble
@@ -33352,6 +33439,7 @@ crunchboard
 crunched
 crunching
 crunchy
+crusade
 crusader
 crush
 crushed
@@ -33509,6 +33597,7 @@ curved
 curves
 curvilinear
 curving
+cushy
 cuss
 cussed
 cusses
@@ -34126,6 +34215,8 @@ defragmentation
 defragmented
 defragmenting
 defragments
+defroster
+defrosters
 defrosting
 deft
 deftly
@@ -35337,6 +35428,7 @@ distracting
 distraction
 distractions
 distractor
+distractors
 distracts
 distress
 distressed
@@ -36381,6 +36473,7 @@ enable
 enabled
 enablement
 enabler
+enablers
 enables
 enabling
 enact
@@ -36716,6 +36809,7 @@ envelopes
 enveloping
 enviable
 envied
+envies
 envious
 enviously
 environment
@@ -37788,6 +37882,7 @@ feely
 fees
 feet
 feets
+feigned
 feigning
 feint
 feinty
@@ -37915,6 +38010,7 @@ fills
 film
 filmed
 filming
+filmmaker
 films
 filter
 filtered
@@ -38703,8 +38799,10 @@ from
 from-scratch
 front
 front-end
+front-engine
 front-facing
 front-loaded
+front-wheel-drive
 frontal
 frontend
 frontend-developer
@@ -38853,6 +38951,7 @@ funniest
 funny
 fur
 furious
+furnace
 furnish
 furnished
 furnishes
@@ -38946,6 +39045,7 @@ gang
 gangly
 gangs
 gap
+gapped
 gaps
 garage
 garages
@@ -39180,6 +39280,7 @@ girlfriends
 girls
 girly
 gist
+gists
 git
 git-based
 git-related
@@ -39798,6 +39899,7 @@ handles
 handling
 handmade
 handoff
+handoffs
 handout
 handover
 hands
@@ -40504,6 +40606,7 @@ how's
 how-to
 how-to's
 howbeit
+howdy
 however
 howl
 howled
@@ -40894,6 +40997,10 @@ immigrates
 immigration
 imminent
 imminently
+immobilize
+immobilized
+immobilizes
+immobilizing
 immorality
 immortal
 immortality
@@ -41133,7 +41240,10 @@ inbreeding
 inbuilt
 inc
 incapable
+incapacitate
 incapacitated
+incapacitates
+incapacitating
 incarnation
 incautious
 incense
@@ -41760,8 +41870,10 @@ inspirational
 inspirations
 inspire
 inspired
+inspirer
 inspires
 inspiring
+inspiringly
 inspiriting
 instabilities
 instability
@@ -42087,6 +42199,7 @@ intersperse
 interspersed
 intersperses
 interspersing
+interstate
 interval
 intervals
 intervene
@@ -43874,6 +43987,7 @@ made
 made-up
 madly
 madness
+maestro
 mafia
 magazine
 magazines
@@ -44608,6 +44722,7 @@ mildest
 mildly
 mildness
 mile
+mileage
 miles
 milestone
 milestones
@@ -44793,6 +44908,7 @@ miscued
 miscues
 miserable
 miserably
+miserly
 misery
 misfit
 misfits
@@ -45281,6 +45397,7 @@ multi-functional
 multi-genre
 multi-group
 multi-head
+multi-hop
 multi-industry
 multi-input
 multi-key
@@ -45318,6 +45435,7 @@ multi-stage
 multi-step
 multi-task
 multi-tasking
+multi-tasks
 multi-term
 multi-threaded
 multi-threading
@@ -45456,6 +45574,7 @@ murmurs
 muscle
 muscles
 muscular
+muse
 museum
 museums
 mushroom
@@ -47358,9 +47477,15 @@ parallelized
 parallelizing
 parallelogram
 parallels
+paralyse
+paralysed
+paralyses
+paralysing
 paralysis
 paralyze
 paralyzed
+paralyzes
+paralyzing
 param
 parameter
 parameter-efficient
@@ -47603,7 +47728,9 @@ payouts
 paypal
 payroll
 pays
+paywall
 paywalled
+paywalls
 pc
 pc's
 pca
@@ -50066,6 +50193,8 @@ rationally
 rationing
 ratios
 rats
+rattle
+rattled
 rattlesnake
 ravage
 ravaged
@@ -50077,6 +50206,7 @@ ravel
 raveled
 raveling
 ravels
+raves
 raving
 raw
 ray
@@ -52106,6 +52236,7 @@ rooming
 roommate
 roommates
 rooms
+roomy
 rooster
 roosters
 root
@@ -52503,6 +52634,7 @@ scene
 scene's
 scenery
 scenes
+scenic
 scent
 sceptic
 sceptical
@@ -53236,6 +53368,7 @@ sheltered
 sheltering
 shelters
 shelves
+shelving
 sheriff
 sheriffs
 shield
@@ -53614,7 +53747,9 @@ sits
 sitter
 sitters
 sitting
+situate
 situated
+situates
 situation
 situational
 situations
@@ -55211,6 +55346,7 @@ stupider
 stupidest
 stupidity
 stupidly
+sturdy
 stutter
 stuttered
 stuttering
@@ -55258,6 +55394,8 @@ sub-system
 sub-tasks
 sub-topics
 sub-tree
+sub-word
+sub-words
 subarea
 subareas
 subarray
@@ -57737,6 +57875,8 @@ ultra-compact
 ultra-easy
 ultra-high
 ultra-lightweight
+ultra-low
+ultra-tall
 ultra-wide
 ultrabook
 ultrabooks
@@ -58029,6 +58169,7 @@ undetected
 undetermined
 undeveloped
 undid
+undiluted
 undirected
 undiscerned
 undisclosed
@@ -58471,6 +58612,7 @@ unsaved
 unsay
 unscalable
 unscaling
+unscheduled
 unscientific
 unscrewed
 unseasonableness
@@ -58712,6 +58854,7 @@ upset
 upsets
 upsetting
 upshift
+upshifting
 upshot
 upside
 upsized
@@ -59305,6 +59448,7 @@ voicing
 void
 voided
 voiding
+voids
 voip
 volatile
 volatileness
@@ -59849,6 +59993,7 @@ whatsapp
 whatsoever
 wheat
 wheel
+wheelbase
 wheelchair
 wheeled
 wheeling
@@ -59895,6 +60040,7 @@ whilst
 whim
 whims
 whimsical
+whimsy
 whine
 whined
 whiner
@@ -60169,6 +60315,7 @@ woody
 wool
 wooly
 word
+word-by-word
 word2vec
 wordcloud
 worded
