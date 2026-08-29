@@ -719,7 +719,6 @@ additives
 Carolina
 documentaries
 Adam
-rotten
 Turing
 Joseph
 pennies
@@ -1012,7 +1011,6 @@ guts
 Koreans
 Franklin
 10x
-LTE
 homo
 feudal
 Mesopotamia
@@ -1471,7 +1469,6 @@ penicillin
 gametes
 Eisenhower
 35mm
-shocks
 flaps
 shootings
 individual's
@@ -1630,7 +1627,6 @@ shortages
 predisposition
 weightlessness
 mast
-duel
 NMR
 epigenetic
 precession
@@ -2094,7 +2090,6 @@ shockwaves
 tetanus
 15-20
 spacial
-blues
 URL11
 Palestinians
 cane
@@ -2133,7 +2128,6 @@ monarchies
 versed
 hydrostatic
 opiate
-salute
 Barbarossa
 sublimation
 insoluble
@@ -2238,7 +2232,6 @@ limp
 Douglas
 demise
 Vinci
-thighs
 metabolites
 Armenian
 olden
@@ -2395,7 +2388,6 @@ rhyming
 rev
 BMI
 GIFs
-nationwide
 wormhole
 gyroscopic
 KGB
@@ -2689,7 +2681,6 @@ soapy
 borne
 dynamo
 Reynolds
-thigh
 histamines
 bogus
 fuselage
@@ -2740,7 +2731,6 @@ wigs
 Melatonin
 CBS
 Skyrim
-duels
 nearsightedness
 CP
 gyroscopes
@@ -3117,7 +3107,6 @@ Braille
 libertarian
 Luke
 xenon
-cathedral
 chameleons
 Gary
 Australia's
@@ -3334,7 +3323,6 @@ Mesopotamian
 quirk
 innervation
 COX
-diapers
 slander
 left-wing
 Dalai
@@ -3797,7 +3785,6 @@ mo
 Lieutenant
 30fps
 assassinations
-obnoxious
 treble
 LCDs
 IUPAC
@@ -3876,7 +3863,6 @@ overt
 EP
 pungent
 downwind
-Mrs
 shorting
 Judicial
 torrenting
@@ -4027,7 +4013,6 @@ Hadrian's
 superfluid
 nucleosynthesis
 cc
-dueling
 rifling
 sicker
 BH
@@ -4338,7 +4323,6 @@ volcanos
 nominees
 flashy
 fret
-patrols
 synesthesia
 Der
 focussed
@@ -4675,7 +4659,6 @@ hearings
 larval
 4-dimensional
 EMT
-snort
 Krebs
 flavorful
 perfected
@@ -5083,7 +5066,6 @@ isotonic
 myelinated
 squatters
 ceded
-snorting
 peacetime
 watershed
 detox
@@ -5234,7 +5216,6 @@ polystyrene
 Nasa
 marital
 thoracic
-safeguards
 ribcage
 honeycomb
 grandfather's
@@ -5821,7 +5802,6 @@ Broglie
 neanderthalensis
 teleported
 turbofan
-Cathedral
 Idaho
 Lenin's
 masonry
@@ -6704,7 +6684,6 @@ Woodrow
 hypertonic
 airships
 italics
-specie
 Baldwin
 Dexter
 room-temperature
@@ -7650,7 +7629,6 @@ Negro
 phosphorous
 ballet
 vermin
-Blues
 jugular
 saber
 QI
@@ -8945,7 +8923,6 @@ giga
 cornering
 Carl's
 SCUBA
-licked
 000x
 MT
 PSN
@@ -9734,7 +9711,6 @@ magicians
 Amphetamines
 fatpeoplehate
 katana
-cavern
 Vantablack
 Mammalian
 Chilean
@@ -10127,7 +10103,6 @@ tachycardia
 sorority
 karat
 abducted
-MR
 presbyopia
 knee-jerk
 resuscitation
@@ -10256,7 +10231,6 @@ grader
 extroverts
 Isle
 accompanies
-snorted
 Nast
 sleep-like
 safes
@@ -10555,7 +10529,6 @@ whiplash
 blue-ish
 jeep
 menstruating
-whoosh
 poised
 smugglers
 Ctrl
@@ -10624,7 +10597,6 @@ backlit
 preemptively
 non-rechargeable
 choreography
-winking
 non-nuclear
 sheriff's
 trans-Atlantic
@@ -11130,7 +11102,6 @@ seashell
 beanie
 periosteum
 junkies
-mr
 tom
 mistreatment
 Leptons
@@ -11735,7 +11706,6 @@ CR
 angst
 Canary
 clique
-Rotten
 bendable
 vases
 EST
@@ -12364,7 +12334,6 @@ Saturdays
 iraq
 9s
 dicey
-waved
 high-intensity
 Slovenia
 dm
@@ -12411,7 +12380,6 @@ bodyweight
 Marilyn
 Sam's
 non-water
-brows
 succumbing
 ptsd
 Pathogens
@@ -12839,7 +12807,6 @@ plunging
 W-2
 Mart
 KS
-complacent
 babble
 streetlight
 econ
@@ -13277,7 +13244,6 @@ tanking
 thumping
 low-calorie
 four-velocity
-diaper
 unsinkable
 Feynman's
 Turkmenistan
@@ -14276,7 +14242,6 @@ Lancet
 childbearing
 Cygnus
 Silphium
-demeaning
 PDE
 t-rex
 interwoven
@@ -15677,7 +15642,6 @@ multipath
 saggy
 stigmas
 lower-class
-chattering
 Presbyterian
 self-limiting
 Nth
@@ -15771,7 +15735,6 @@ TheDonald
 RS
 AUX
 floater
-grin
 couponing
 UCMJ
 Milgram
@@ -16015,7 +15978,6 @@ tautological
 desireable
 electro-chemical
 Zen
-pry
 Prostate
 gamey
 syrupy
@@ -16349,7 +16311,6 @@ desensitize
 Party's
 Tokamak
 semi-related
-ditched
 cinematographer
 top-notch
 recidivism
@@ -17127,7 +17088,6 @@ RP
 Wonderland
 habilis
 vsauce
-groan
 Olber's
 anti-static
 Prostitutes
@@ -19557,7 +19517,6 @@ Haig
 Philippe
 Nathaniel
 Neo-Assyrian
-Salute
 Foner
 Marne
 Elm11
@@ -19901,7 +19860,6 @@ catchment
 flipbook
 photocopiers
 peices
-patted
 splattered
 tramp
 nailbed
@@ -20533,7 +20491,6 @@ phallic
 relevent
 judaism
 Cinco
-Duels
 discretely
 overhyped
 LCL
@@ -21087,7 +21044,6 @@ Artic
 counter-example
 Takotsubo
 Congress's
-Dueling
 muddle
 hajj
 Cumulonimbus
@@ -21829,7 +21785,6 @@ Whistleblower
 lipo
 POMC
 well-informed
-good-looking
 Arcades
 photocopying
 road's
@@ -23462,7 +23417,6 @@ Rhodesian
 pried
 A-D
 Waal's
-cavernous
 Elsevier
 Robert's
 anti-fog
@@ -25111,7 +25065,6 @@ wetsuits
 mid-20s
 out-of-pocket
 uu
-obnoxiously
 magpies
 whisking
 wen
@@ -27871,7 +27824,6 @@ transparant
 ransoms
 quipped
 nominating
-Duel
 dioxins
 gimballing
 orgasming
@@ -28095,7 +28047,6 @@ defrauded
 mescaline
 MOBAs
 sirloin
-demean
 16S
 Tuxedo
 Bridal
@@ -28141,7 +28092,6 @@ pithy
 Aruba
 submucosal
 arcsin
-squealing
 harbinger
 candied
 cross-breeding
@@ -29304,7 +29254,6 @@ prow
 Ballet
 Minie
 anti-energy
-all-day
 hard-drives
 Grazing
 32nm
@@ -36913,7 +36862,6 @@ Marfan
 well-received
 serration
 Gray's
-scowl
 unfun
 oscars
 xtra
@@ -37344,7 +37292,6 @@ overdoes
 cashes
 precident
 oversize
-Snorting
 MPEG-1
 favouritism
 pittance
@@ -38733,7 +38680,6 @@ saccule
 4kHz
 glottal
 hardwork
-Safeguards
 non-round
 threeteen
 A5
@@ -42409,7 +42355,6 @@ Frederiks
 Valerian
 Corsair
 withering
-PoC
 Tolstoy's
 AskPhilosophy
 Yunnan
@@ -42613,7 +42558,6 @@ Braithwaite
 Helmut
 Orthopedics
 Caligula's
-duelists
 dianamn
 cecikierk
 sea-faring
@@ -46239,7 +46183,6 @@ high-salt
 intra-abdominal
 guzzling
 delinquents
-grinning
 18-26
 down-syndrome
 Moisturize
@@ -47524,7 +47467,6 @@ try's
 Sheldon's
 Buttermilk
 NETFLIX
-scowling
 high-water
 wooing
 integumentary
@@ -47651,7 +47593,6 @@ different-sized
 bonemeal
 intercooler
 near-infinite
-winked
 civets
 15-year-old
 disfunctional
@@ -50557,7 +50498,6 @@ Brother's
 Prosthetics
 Moloch
 SL
-Thigh
 Mesentery
 Halide
 magnetizations
@@ -51364,7 +51304,6 @@ Hennessy
 Calloway
 singal
 Gigantism
-Chattering
 Thetans
 Debtors
 uncompressable
@@ -52423,7 +52362,6 @@ non-animal
 7-year-old
 1lbs
 eye-contact
-gulped
 Privateers
 newscaster
 hyponychium
@@ -58122,7 +58060,6 @@ AQAP
 poular
 Earthlings
 auto-flush
-preselection
 Pense
 gemologist
 Percival
@@ -62119,7 +62056,6 @@ Blot
 University-level
 phoning
 600Hz
-seer
 108MHz
 200KHz
 Kombat
@@ -63522,7 +63458,6 @@ Boosters
 APCP
 KoinyeWest
 banshee
-Diaper
 JDC
 Winkle
 declaratory
@@ -64265,7 +64200,6 @@ opinion-size-age-shape-colour-origin-material-purpose
 Willn't
 Nationals
 on-key
-Shocks
 defusers
 un-tanned
 Bjorn
@@ -65809,7 +65743,6 @@ strollers
 multimillionaire
 photon-induced
 camgirls
-mrs
 Man-like
 emulsifies
 theraputic
@@ -67796,7 +67729,6 @@ surce
 flush-able
 sugar-containing
 levelling
-Nationwide
 accute
 4-5ft
 bone-marrow
@@ -67821,7 +67753,6 @@ Redditer
 austrians
 Malt-O-Meal
 msnbc
-Grinning
 one-man
 anti-corruption
 user-fees
@@ -73263,7 +73194,6 @@ DM's
 potentiates
 minusculus
 earth-time
-Pry
 Four-Wheel
 Elise
 Hertzsprung
@@ -84743,7 +84673,6 @@ smelliness
 Piccard
 overgrooming
 monopropellant
-fatherhood
 Nuna
 Sapolsky's
 Dermatologists
@@ -84988,7 +84917,6 @@ subducts
 seedbed
 morpholine
 phenethyl
-SEER
 Yeniseian
 decerebrate
 themeaningofhaste
@@ -87274,7 +87202,6 @@ dinosaur-sized
 Magafauna
 terror-birds
 Calexit
-motioned
 formaldehyte
 splooges
 F-106
@@ -103448,7 +103375,6 @@ buyed
 ZetaBytes
 TMO
 waaayyy
-Winking
 covertness
 rabbitlion
 non-obtrusive
@@ -106867,7 +106793,6 @@ pettings
 shakin
 soupey
 bumpey
-clinicals
 unvaible
 Massee
 Choreographers
@@ -117562,7 +117487,6 @@ responsiblity
 refusbishing
 c-rod
 non-fighters
-elbowed
 Hylauric
 Rosehip
 virus-induced
@@ -121137,7 +121061,6 @@ Anti-radar
 Counsellors
 stanky
 aquit
-smirk
 mountpoints
 Sorites
 radiosensitivity
@@ -123729,7 +123652,6 @@ Mint-flavored
 libbing
 DVD-sized
 Stubenville
-Patrols
 cardiomyopathic
 reemphases
 two-spooner
@@ -133891,7 +133813,6 @@ body-double
 1070p
 Snitching
 3am-7am
-WHOOSH
 snowying
 cuasing
 Sewol
@@ -134135,7 +134056,6 @@ anti-woman
 dualists
 Ex-smoker
 communication's
-Specie
 Macro-economists
 AIR-2
 M-29
@@ -140858,7 +140778,6 @@ atthe
 tecnhique
 accsess
 cinderella
-sparkled
 mri's
 time-high
 Oases
@@ -147702,7 +147621,6 @@ majores
 minores
 nowerdays
 historiography's
-mused
 bat-men
 wilson
 55-75
@@ -149733,7 +149651,6 @@ dictator-free
 blanched
 Rush's
 serbian
-shallowness
 Bren
 MEFO-bills
 AskHistorians-threads
@@ -151211,7 +151128,6 @@ Catholic-style
 sedevacantists
 home-lands
 Franzese
-scowled
 guffaw
 unasailed
 lunch-breaks
@@ -159388,7 +159304,6 @@ Fresco
 Nilotic
 Archeologico
 guises
-jubilation
 conscience-based
 previously-free-labor
 Aescolanus
@@ -163369,7 +163284,6 @@ RedditorstoGoogleThatForMe
 less-obviously
 Anglicizing
 Grun
-Grin
 Defaultgems
 550s
 fell-like-rain
@@ -173280,7 +173194,6 @@ mega-breweries
 near-beers
 prohibition's
 Swordfighting
-Duelist
 Ridlys
 side-businesses
 coffee-roasting
@@ -174221,7 +174134,6 @@ Berber-dominated
 Aghabids
 Adonai
 Ambrus
-duelist
 20-to-40
 1889-90
 Age-specific
@@ -179339,7 +179251,6 @@ LRC
 VCO's
 corraborating
 Zerowantuthri
-Obnoxious
 Deformities
 slow-cooking
 bivalent
