@@ -1232,7 +1232,6 @@ platelets
 Sudan
 salmonella
 VIII
-waist
 CERN
 Luther
 flavored
@@ -2360,7 +2359,6 @@ inanimate
 Olympus
 mammoth
 infinitesimal
-aroma
 Watson
 toenails
 helix
@@ -2736,7 +2734,6 @@ CP
 gyroscopes
 bra
 guerrilla
-wife's
 silt
 pellets
 strobe
@@ -2923,7 +2920,6 @@ Blu-ray
 solder
 4WD
 dislodge
-sleeve
 Li
 immigrate
 deterioration
@@ -4273,7 +4269,6 @@ childish
 psyche
 ratification
 Mitochondrial
-jerking
 Sirius
 non-lethal
 yuan
@@ -4300,7 +4295,6 @@ sludge
 unreactive
 Maria
 ot
-pleading
 halos
 Adam's
 treads
@@ -5323,7 +5317,6 @@ crustaceans
 Templar
 bilayer
 Aristotle's
-rebellious
 x2
 Estrogen
 tasteless
@@ -5604,7 +5597,6 @@ lesion
 Hiccups
 grafting
 intramuscular
-partying
 UFC
 popes
 lodge
@@ -5616,7 +5608,6 @@ taper
 Tsunami
 coronal
 homeostatic
-shrug
 kindergarten
 earthworms
 brigade
@@ -7296,7 +7287,6 @@ daughter's
 youd
 UBI
 50m
-sawdust
 Koko
 DoD
 half-way
@@ -7556,7 +7546,6 @@ turd
 saturn
 joule
 misfiring
-reverence
 thousandths
 Jason
 fer
@@ -7862,14 +7851,12 @@ resounding
 Earwax
 misfire
 TWC
-tugging
 husbandry
 bodys
 rallying
 20ft
 two-party
 Manslaughter
-strangled
 suppressants
 KHz
 negro
@@ -8586,7 +8573,6 @@ antiques
 Febreze
 pastry
 kale
-weathered
 maxed
 dentin
 infighting
@@ -8934,7 +8920,6 @@ bagpipes
 racecar
 Uranium-238
 bowing
-son's
 Nash
 sift
 Jupiters
@@ -9142,7 +9127,6 @@ cloudiness
 massacres
 AES
 hilariously
-interrogated
 unfrozen
 culture's
 propogate
@@ -10937,7 +10921,6 @@ Lily
 prosecutions
 centimetres
 bystander
-tee
 Commercials
 periodontal
 dentures
@@ -11864,7 +11847,6 @@ ons
 AMA's
 Homicide
 stereos
-pursed
 ricin
 Amin
 anti-microbial
@@ -13011,7 +12993,6 @@ orifices
 base-2
 debunks
 Mazda
-ulterior
 unsightly
 ferrets
 superstars
@@ -15262,7 +15243,6 @@ Thomson
 heatwaves
 Westinghouse
 Motorola
-Pleading
 koalas
 side-note
 Patagonia
@@ -15329,7 +15309,6 @@ state-level
 welders
 grazed
 Immunodeficiency
-thump
 P450
 extramarital
 Hydration
@@ -15346,7 +15325,6 @@ Picard
 Schroedinger's
 cuckoo
 Madame
-cocked
 epistemology
 alphas
 re-emitting
@@ -15839,7 +15817,6 @@ Cena
 Asexual
 writer's
 V4
-garnished
 flipside
 Dora
 Scrooge
@@ -17487,7 +17464,6 @@ chaperone
 carte
 5-20
 han
-sweetie
 NM
 smothering
 alkaloid
@@ -17778,7 +17754,6 @@ degredation
 egyptians
 superconductive
 alcohol-based
-Reverend
 Campbell's
 winglets
 secularization
@@ -18589,7 +18564,6 @@ bunching
 splintered
 eggnog
 hypergolic
-cocking
 petal
 cutouts
 contorted
@@ -20181,7 +20155,6 @@ sucessfully
 wildcards
 Phosphene
 Marvin
-Babe
 Freakonomics
 1000-1500
 cubicle
@@ -20506,7 +20479,6 @@ Millenium
 Becasue
 calvary
 Calvary
-babe
 pre-teen
 Versace
 receiver's
@@ -22455,7 +22427,6 @@ kinda-sorta
 Alto
 100Mbps
 200x
-apologetic
 16mm
 mudslides
 Tezuka
@@ -24113,7 +24084,6 @@ DSLAM
 hoot
 35-50
 Endocrine
-reverend
 overstatement
 splanchnic
 Li-Fi
@@ -24444,7 +24414,6 @@ PTO
 Dictatorships
 memristor
 memristors
-alluring
 gangsta
 baller
 Framers
@@ -24543,7 +24512,6 @@ SJWs
 Philosopher's
 Metacritic
 reactionaries
-prying
 co-dependent
 spectroscope
 mumbo-jumbo
@@ -27251,7 +27219,6 @@ THCA
 Domino's
 dipstick
 capillarity
-moistening
 Shack
 drought-stricken
 cataclysm
@@ -28885,7 +28852,6 @@ bandaids
 Dysphoria
 perscription
 Twinkie
-Sleeve
 Munster
 Kanto
 NiCad
@@ -31354,7 +31320,6 @@ cypher
 Sitcoms
 pendula
 protozoan
-raked
 DH
 Fri
 breadwinners
@@ -32691,7 +32656,6 @@ dartboard
 toque
 e-liquid
 Maus
-shrugs
 anodes
 doldrums
 snake-oil
@@ -34775,7 +34739,6 @@ mantissa
 assyrian
 Greenland's
 Inconel
-mending
 ionise
 Jakob
 Baikonur
@@ -37974,7 +37937,6 @@ Broil
 Yum
 60s-70s
 Polycarbonate
-TEE
 sunbeam
 f2
 band-aids
@@ -38454,7 +38416,6 @@ in-sync
 Jacksonian
 ill-equipped
 recycleable
-minion
 Pinto
 concertos
 overstocked
@@ -38792,7 +38753,6 @@ rinks
 brussels
 neurogenic
 overstimulating
-interrogator
 Ditko
 bogeys
 0'C
@@ -40071,7 +40031,6 @@ NTs
 oj
 99-100
 retcon
-aromatherapy
 lysosomes
 Lannister
 Anthony's
@@ -40278,7 +40237,6 @@ tazed
 Optometrists
 3-400
 uneconomic
-mutter
 poofed
 CDOs
 CDO
@@ -40679,7 +40637,6 @@ PREA
 Vines
 Marche
 salsas
-traitorous
 RealD
 Hist
 T-mobile
@@ -45223,7 +45180,6 @@ god-awful
 undescended
 fairground
 windfarms
-Mutter
 co-conspirators
 GUIs
 Leach
@@ -45920,7 +45876,6 @@ wax-like
 ipsum
 ghee
 Theory's
-clumsily
 profit-sharing
 Endorphin
 Bisbee
@@ -47248,7 +47203,6 @@ Deportation
 neo-cortex
 Navient
 sonething
-charmer
 contries
 Pennsylvania's
 vapers
@@ -47951,7 +47905,6 @@ FireWire
 Mujahadeen
 echidna
 Acrylic
-seedy
 ship-based
 Mildew
 Herc2
@@ -52243,7 +52196,6 @@ scuppers
 RTP
 selfs
 obect
-shackled
 Cannabidiol
 dermatological
 hallucis
@@ -52413,7 +52365,6 @@ gmos
 unacknowledged
 heterotrophic
 1400-1800
-unblinking
 antielectrons
 kat
 SpaceTime
@@ -59404,7 +59355,6 @@ Neo-nazism
 44kHz
 48kHz
 Lamborghini's
-sheepishly
 bottler
 pre-fab
 effectivness
@@ -60163,7 +60113,6 @@ Schoolbus
 Gnosticism
 Theists
 hostiles
-Tee
 Frosting
 beachgoers
 drasticaly
@@ -64757,7 +64706,6 @@ preoccupying
 red-pink
 Krill
 gun-point
-Wife's
 clark
 EGFR
 spectrographs
@@ -68682,7 +68630,6 @@ anti-foreign
 subverts
 logitech
 well-described
-Sweetie
 CleverBot
 storybook
 Volkswagon
@@ -71040,7 +70987,6 @@ meatgrinder
 bayer
 TVShow
 Circlejerk
-Jerking
 button's
 retreads
 earnt
@@ -71338,7 +71284,6 @@ Rubik
 192-bit
 schoolkids
 Caulfield
-flunking
 Lennon's
 Hartung
 x265
@@ -72527,7 +72472,6 @@ rbcs
 motion-activated
 heat-activated
 J2
-accolades
 Joeseph
 Orr
 Y2
@@ -81023,7 +80967,6 @@ yappon
 jaypon
 zappan
 Oniedia
-Son's
 faience
 battlements
 ance
@@ -88041,7 +87984,6 @@ Natalis
 Solis
 Invicti
 Half-time
-Waist
 two-trigger
 regulr
 Dragonsreach
@@ -93172,7 +93114,6 @@ office-pen
 UltraCulture
 hybercube
 moolah
-Clumsily
 7200RPM
 70-90MB
 1200MB
@@ -96654,7 +96595,6 @@ Yatsura
 misanthropic
 follwed
 goerbechev
-partied
 Flashplayer
 memory-hogging
 bug-ridden
@@ -101826,7 +101766,6 @@ Perles
 sometimes's
 shakespear
 annunciate
-Aroma
 Counsellor
 LGBTQA
 catagoriseable
@@ -101994,7 +101933,6 @@ Tumblehome
 tumblehome
 USAF's
 rainmaker
-Partying
 ovearheat
 honor-cultures
 re-calculates
@@ -103565,7 +103503,6 @@ inconvinient
 pumonary
 reoxygenation
 pseudo-autosomal
-widowers
 widewe
 widewa
 super-family
@@ -109256,7 +109193,6 @@ f-22s
 tea-producing
 Hotelling's
 vomition
-Pursed
 R-134a
 shiatsu
 defense's
@@ -110100,7 +110036,6 @@ past-due
 infeasibility
 difficult-to-predict
 wage-warping
-kisser
 undersample
 poll's
 blockup
@@ -120899,7 +120834,6 @@ e46
 cayennes
 MI6's
 cutaways
-vowing
 shitbaggery
 Off-network
 sedentariness
@@ -140158,7 +140092,6 @@ per-inch
 2-weeks
 potbellies
 USCS
-Aromatherapy
 Trig
 non-sodium
 Prologic
@@ -140605,7 +140538,6 @@ antiobiotics
 9-panel
 debarked
 fesasable
-Tugging
 vechiles
 sensibles
 ill-designed
@@ -154065,7 +153997,6 @@ Battenburg
 Expungement
 Depredations
 Dacoity
-Strangled
 Imaginings
 Afro-Asian
 Uzbekistan-Kyrgyzstan
@@ -154756,7 +154687,6 @@ dvergar
 vaner
 Neatherdal
 aclimatisation
-Rebellious
 numerate
 diasporic
 State-building
@@ -170884,7 +170814,6 @@ fancyfreecb
 namedays
 DangerCosmo
 tricorner
-Cocked
 pre-and-early-Islamic
 Matsell's
 Matsell
@@ -173627,7 +173556,6 @@ Bourrienne
 panentheistic
 Virgnia
 Excommunication
-rebelliousness
 pizzarias
 Port'Alba
 Dragon-like
